@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "potionhud",
+  "version": "${version}",
+  "name": "Potion HUD",
+  "environment": "client",
+  "entrypoints": { "client": ["com.potionhud.PotionHud"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
